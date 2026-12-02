@@ -12,9 +12,9 @@ TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)
 |---|---|
 | Goal anchor | `README.md` — `以敦煌为例，壁画遗址拥有 4.5万㎡壁画 ，但仅有 100多名修复师 ： [project: mural-restoration]` |
 | Frozen on | 2026-12-01 |
-| Goal SHA-256 | `5d55bb277537ff38ba7e7dbca8d7e8548c04842882876a8ba1801da2627e2559` |
+| Goal SHA-256 | `5ece5cd2c7ee90a11a07c45eb509a2381c189032c18fc5bdf9c4d2f7fad8b0c9` |
 | Test set | `test_cases/release/mural-restoration.items.json` (22 items, STRICT) |
-| Test-set SHA-256 | `10d3aecf87021754a1ecca59c08f0df5ac90fca4f3e2777191bb71abcb2114df` |
+| Test-set SHA-256 | `5504633cbcab2bc1d1eae7595dc373af2bcae5fe767f17283c9a5dd37d70174e` |
 | Item classes | author_independent, boundary, happy_path, negative, safety |
 | Risks covered | as_built_drift, credential_exposure, declared_capability_gap, dependency_drift, missing_required, oversize_input, snapshot_boundary |
 | Holdout | 2 items, excluded from scoring |

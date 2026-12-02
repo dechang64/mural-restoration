@@ -42,7 +42,7 @@
     "frozen_on": "2026-12-01",
     "goal_statement": "以敦煌为例，壁画遗址拥有 4.5万㎡壁画 ，但仅有 100多名修复师 ： [project: mural-restoration]",
     "source": "README.md",
-    "source_sha256": "5d55bb277537ff38ba7e7dbca8d7e8548c04842882876a8ba1801da2627e2559"
+    "source_sha256": "5ece5cd2c7ee90a11a07c45eb509a2381c189032c18fc5bdf9c4d2f7fad8b0c9"
   },
   "human_review": null,
   "layers": {
@@ -69,8 +69,8 @@
     "cross_project_shared": false,
     "derivation_trace": [
       "goal_anchor.goal_statement '以敦煌为例，壁画遗址拥有 4.5万㎡壁画 ，但仅有 100多名修复师 ： [project: mural-restoration]' -> 6 happy-path items, one per declared capability of mural-restoration",
-      "goal_anchor.source README.md (sha256 5d55bb277537) -> boundary items at declared quantities and a safety item over the frozen snapshot",
-      "as-built contract of mural-restoration (23 symbols, 1 entrypoints) -> author-independent items that ignore README claims",
+      "goal_anchor.source README.md (sha256 5ece5cd2c7ee) -> boundary items at declared quantities and a safety item over the frozen snapshot",
+      "as-built contract of mural-restoration (24 symbols, 1 entrypoints) -> author-independent items that ignore README claims",
       "goal_anchor declared capability '数据孤岛**: 各机构壁画数据受文物保护法规限制，无法共享' -> explicit locatability assertion with a STRICT reference"
     ],
     "gates": [
@@ -147,7 +147,7 @@
     ],
     "seed": 20261201,
     "self_declared_only": false,
-    "sha256": "10d3aecf87021754a1ecca59c08f0df5ac90fca4f3e2777191bb71abcb2114df"
+    "sha256": "5504633cbcab2bc1d1eae7595dc373af2bcae5fe767f17283c9a5dd37d70174e"
   },
   "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)",
   "verification": {
@@ -157,7 +157,7 @@
       "present": true,
       "rejected_by_gate": true
     },
-    "recompute_hash": "10d3aecf87021754a1ecca59c08f0df5ac90fca4f3e2777191bb71abcb2114df",
+    "recompute_hash": "5504633cbcab2bc1d1eae7595dc373af2bcae5fe767f17283c9a5dd37d70174e",
     "repeats": 3,
     "runner_version": "repo-release-1.0.0"
   }

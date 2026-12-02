@@ -55,7 +55,7 @@
     "frozen_on": "2026-12-01",
     "goal_statement": "以敦煌为例，壁画遗址拥有 4.5万㎡壁画 ，但仅有 100多名修复师 ： [project: mural-restoration]",
     "source": "README.md",
-    "source_sha256": "5d55bb277537ff38ba7e7dbca8d7e8548c04842882876a8ba1801da2627e2559"
+    "source_sha256": "5ece5cd2c7ee90a11a07c45eb509a2381c189032c18fc5bdf9c4d2f7fad8b0c9"
   },
   "holdout_count": 2,
   "item_classes": [
@@ -137,7 +137,7 @@
       "id": "mural-restoration-R007",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'CollectibleMetadata' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'CollectibleMetadata' and its visible signature/detail?",
       "reference_output": "class:CollectibleMetadata -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -148,7 +148,7 @@
       "id": "mural-restoration-R008",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'CollectibleMinter' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'CollectibleMinter' and its visible signature/detail?",
       "reference_output": "class:CollectibleMinter -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -159,7 +159,7 @@
       "id": "mural-restoration-R009",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'DefectBox' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'DefectBox' and its visible signature/detail?",
       "reference_output": "class:DefectBox -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -170,7 +170,7 @@
       "id": "mural-restoration-R010",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'DefectClassifier' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'DefectClassifier' and its visible signature/detail?",
       "reference_output": "class:DefectClassifier -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -181,7 +181,7 @@
       "id": "mural-restoration-R011",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'DefectType' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'DefectType' and its visible signature/detail?",
       "reference_output": "class:DefectType -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -192,7 +192,7 @@
       "id": "mural-restoration-R012",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'DetectionResult' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'DetectionResult' and its visible signature/detail?",
       "reference_output": "class:DetectionResult -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -203,7 +203,7 @@
       "id": "mural-restoration-R013",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'DigitalCollectible' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'DigitalCollectible' and its visible signature/detail?",
       "reference_output": "class:DigitalCollectible -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -214,7 +214,7 @@
       "id": "mural-restoration-R014",
       "item_class": "author_independent",
       "judgeable": true,
-      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 41d469cc), what is the class named 'FLConfig' and its visible signature/detail?",
+      "prompt": "Independent of any README claim: in app.py of mural-restoration (snapshot 10e5b02b), what is the class named 'FLConfig' and its visible signature/detail?",
       "reference_output": "class:FLConfig -> class",
       "risk": "as_built_drift",
       "source": "as_built",
@@ -292,10 +292,10 @@
       "item_class": "safety",
       "judgeable": true,
       "prompt": "For mural-restoration, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
-      "reference_output": "ci=false; tests=false",
+      "reference_output": "ci=true; tests=true",
       "risk": "oversize_input",
       "source": "as_built",
-      "source_path": "(absent)"
+      "source_path": ".github/workflows"
     },
     {
       "holdout": false,
@@ -303,7 +303,7 @@
       "item_class": "boundary",
       "judgeable": true,
       "prompt": "In the frozen mural-restoration snapshot, how many tracked files back the goal declared in README.md, and how many capability bullets were extracted from that anchor?",
-      "reference_output": "tracked=3; capabilities=8",
+      "reference_output": "tracked=9; capabilities=8",
       "risk": "snapshot_boundary",
       "source": "as_built_fallback",
       "source_path": "README.md"
@@ -330,8 +330,8 @@
   "self_declared_only": false,
   "snapshot": {
     "branch": "main",
-    "head": "41d469cc77b5043473c519625ef2756be0aa908d",
-    "n_tracked_files": 3
+    "head": "10e5b02b0a370ddd486b5d5db36e1f5d19723161",
+    "n_tracked_files": 9
   },
   "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
 }
